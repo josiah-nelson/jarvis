@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "API (uvicorn)",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "apps.api.main:app",
+        "--reload"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Worker (run one)",
+      "type": "python",
+      "request": "launch",
+      "program": "apps/worker/runner.py",
+      "args": [
+        "${input:runId}"
+      ],
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "runId",
+      "type": "promptString",
+      "description": "Run ID to execute"
+    }
+  ]
+}

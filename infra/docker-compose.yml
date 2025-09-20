@@ -1,0 +1,14 @@
+
+services:
+  api:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes: [ ".:/app" ]
+    command: bash -lc "pip install -r apps/api/requirements.txt -r packages/requirements.txt && uvicorn apps.api.main:app --host 0.0.0.0 --port 8000"
+    ports: [ "8000:8000" ]
+  worker:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes: [ ".:/app" ]
+    command: bash -lc "pip install -r apps/worker/requirements.txt -r packages/requirements.txt && sleep infinity"
+    depends_on: [ api ]

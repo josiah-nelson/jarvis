@@ -1,0 +1,12 @@
+{
+  "title": "Hello Vertical Slice",
+  "intent": "Prove Jarvis v0 end-to-end",
+  "inputs": [],
+  "interfaces_allowed": [],
+  "acceptance_tests": [
+    "API returns run_id",
+    "Worker writes events.jsonl and story-of-work.md"
+  ],
+  "timebox_minutes": 30,
+  "autonomy_level": "L1"
+}

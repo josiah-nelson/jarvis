@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "API dev",
+      "type": "shell",
+      "command": "uvicorn apps.api.main:app --reload",
+      "problemMatcher": []
+    },
+    {
+      "label": "Worker demo",
+      "type": "shell",
+      "command": "python apps/worker/runner.py $RUN_ID",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "why_now": {
+      "type": "string"
+    },
+    "link_to_work": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "appetite_minutes": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}
